@@ -1,110 +1,109 @@
-<!-- Star Trek Banner -->
-<p align="center">
-  <img src="https://copilot.microsoft.com/th/id/BCO.89dffb42-ca6e-459c-b4d1-fd7578d1f859.png" alt="Star Trek Banner" width="100%">
-</p>
+<div align="center">
 
-# 👋 Hello, I'm Mozart Cuman! It's nice to see you here!!!
+# M O Z A R T &nbsp; C U M A N
 
-💻 Software Developer passionate about **Java**, **Python**, and **React**  
-🚀 Experienced with **Spring Boot** and **MySQL**, building full-stack applications  
-📚 Strong foundation in Software Engineering and Object-Oriented Programming  
-🤝 Skilled in teamwork, adaptability, and professional communication  
-🌍 Eager to contribute to innovative projects and grow in dynamic environments  
-🔧 Hands-on experience with tools like Git, Swagger, Insomnia, and Render  
-📈 Familiar with cloud computing concepts, currently advancing knowledge in **AWS**  
-🎓 Graduate of the Generation Brasil program, with 488 hours of intensive training  
-💡 Developed practical projects including CRUD systems, corporate applications, and banking interfaces  
-🌟 Committed to continuous learning, persistence, and delivering impactful solutions
+### SOFTWARE ENGINEERING / SYSTEMS ARCHITECTURE / APPLIED RESEARCH
+
+*Build with purpose. Design for resilience. Never stop exploring.*
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-252A34?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mozart-cuman-albuquerque/)
+[![Portfolio](https://img.shields.io/badge/GitHub-Portfolio-B69A60?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mozartCuman?tab=repositories)
+
+</div>
 
 ---
 
-## 🎵 What I'm Listening To
-[![Spotify](https://img.shields.io/badge/Spotify-1ED760?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/user/31wa32vhhttafi5izozzrayx3fdi)
+## 01 / Engineering mindset
+
+I am a software engineer working across full-stack development, system design and infrastructure. My interests extend beyond building interfaces: I want to understand how software behaves under failure, how its components interact, and how it can evolve without sacrificing reliability.
+
+I approach engineering through modular architecture, practical experimentation, careful validation and continuous learning. My background includes Java and Spring Boot, full-stack development with React and TypeScript, and Python for automation and experimentation.
+
+> Complexity is not a feature. Understanding it is the work.
+
+## 02 / Areas of practice
+
+| Discipline | Focus |
+| --- | --- |
+| Software architecture | Modular components, reusable interfaces, maintainability and integration |
+| Full-stack engineering | React, TypeScript, APIs, relational databases and authentication |
+| Data engineering | Data ingestion, processing, schema evolution and analytics |
+| Reliability | Idempotency, failure recovery, observability and controlled releases |
+| Infrastructure | Network topology, visualization and local-first engineering tools |
+| Security research | Authorized testing, access control, isolation and defensive design |
+| Applied research | Computational geometry, simulation and neural network fundamentals |
+
+## 03 / Technology stack
+
+**Application engineering**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-252A34?style=flat-square&logo=typescript&logoColor=3178C6)
+![React](https://img.shields.io/badge/React-252A34?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-252A34?style=flat-square&logo=vite&logoColor=BD8CFF)
+![Python](https://img.shields.io/badge/Python-252A34?style=flat-square&logo=python&logoColor=FFD343)
+![Java](https://img.shields.io/badge/Java-252A34?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-252A34?style=flat-square&logo=springboot&logoColor=6DB33F)
+
+**Data and infrastructure**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-252A34?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-252A34?style=flat-square&logo=supabase&logoColor=3ECF8E)
+![MySQL](https://img.shields.io/badge/MySQL-252A34?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-252A34?style=flat-square&logo=git&logoColor=F05032)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-252A34?style=flat-square&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-252A34?style=flat-square&logo=linux&logoColor=FCC624)
+
+## 04 / Selected public work
+
+| Project | Domain | Description |
+| --- | --- | --- |
+| [CovidDataFlow](https://github.com/mozartCuman/covidDataFlow) | Data engineering | Python project for data collection, persistence and retrieval |
+| [CovidDataFlow Frontend](https://github.com/mozartCuman/covidDataFlow_Frontend) | Data visualization | React interface for exploring collected data |
+| [ShapeOne](https://github.com/mozartCuman/shapeone) | Application development | Fitness application project |
+| [Delivery Rangers](https://github.com/mozartCuman/delivery-rangers) | Application development | Earlier collaborative development project |
+
+My public repositories also document the foundations of my engineering journey, including object-oriented programming, relational databases, API development and front-end engineering.
+
+## 05 / Research and development agenda
+
+The following are research directions and portfolio goals, rather than claims of finished public products.
+
+| Direction | Objective |
+| --- | --- |
+| Infrastructure cartography | Model physical networks as interactive, portable topology graphs |
+| Distributed observability | Explore availability, latency and failure isolation in controlled environments |
+| Secure-by-design systems | Demonstrate tenant isolation, authorization and auditability in synthetic labs |
+| Reliable data integration | Study idempotent synchronization, retries and reconciliation |
+| Applied computational geometry | Translate mathematical models into visual simulations |
+| Neural networks from first principles | Implement and explain core learning algorithms without relying on opaque abstractions |
+
+## 06 / Engineering principles
+
+- Prefer reusable solutions over isolated patches.
+- Make system behavior observable and failure modes explicit.
+- Validate changes in controlled environments before releasing them.
+- Treat authorization, privacy and data integrity as architectural concerns.
+- Keep documentation close to the code.
+- Measure before claiming performance improvements.
+
+## 07 / Development activity
+
+[![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=mozartCuman&bg_color=101114&color=B69A60&line=B69A60&point=E8E4D8&hide_border=true)](https://github.com/mozartCuman)
+
+## 08 / Background and continuous learning
+
+Graduate of the Generation Brasil intensive training program (488 hours). Continuing to explore software architecture, network engineering, cybersecurity, mathematical logic and machine learning through practical projects and experiments.
+
+My professional and private work is intentionally separated from this public portfolio. Public demonstrations use independent implementations and synthetic data where appropriate.
 
 ---
 
-## 🔧 Technologies
+<div align="center">
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+**MOZART CUMAN**
 
----
+*Software engineering is a discipline of curiosity, precision and responsibility.*
 
-## 📂 Featured Projects
+Live long and prosper. 🖖
 
-- 🧪 [CovidDataFlow (Backend)](https://github.com/mozartCuman/covidDataFlow)  
-  *Data persistence, retrieval, and scraping with Python*
-
-- 🌐 [CovidDataFlow_Frontend](https://github.com/mozartCuman/covidDataFlow_Frontend)  
-  *React interface for visualizing data collected by the backend*
-
-- 💪 [ShapeOne Fitness App](https://github.com/mozartCuman/shapeone)  
-
----
-
-## 📊 Alternative Stats
-
-### 🔥 Contributions
-![Contributions](https://github-contribution-stats.vercel.app/api/?username=mozartCuman)
-
-<!-- Nerd GIF on the right -->
-<p align="right">
-  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExMGdzZTd2bTczaGUwMXdob2JvazdkMHZleG44MTJtdnl2ZDY2dHdxbyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xaO6TmgQmKEQ4516sE/giphy.gif" width="200" alt="Live Long and Prosper">
-</p>
-
-### 📈 Activity
-![Activity](https://github-readme-activity-graph.vercel.app/graph?username=mozartCuman&theme=dracula)
-
-### ⭐ Popularity
-![Stars](https://img.shields.io/github/stars/mozartCuman?style=social)
-![Followers](https://img.shields.io/github/followers/mozartCuman?style=social)
-
-### 🛠 Commits, Issues and PRs
-#### CovidDataFlow
-![Commits](https://badgen.net/github/commits/mozartCuman/covidDataFlow)
-![Issues](https://badgen.net/github/issues/mozartCuman/covidDataFlow)
-![PRs](https://badgen.net/github/prs/mozartCuman/covidDataFlow)
-
-#### CovidDataFlow_Frontend
-![Commits](https://badgen.net/github/commits/mozartCuman/covidDataFlow_Frontend)
-![Issues](https://badgen.net/github/issues/mozartCuman/covidDataFlow_Frontend)
-![PRs](https://badgen.net/github/prs/mozartCuman/covidDataFlow_Frontend)
-
-#### ShapeOne
-![Commits](https://badgen.net/github/commits/mozartCuman/shapeone)
-![Issues](https://badgen.net/github/issues/mozartCuman/shapeone)
-![PRs](https://badgen.net/github/prs/mozartCuman/shapeone)
-
----
-
-## 👀 Visitors
-![Visitors](https://visitor-badge.laobi.icu/badge?page_id=mozartCuman)
-
----
-
-## ❓ Mini Quiz
-**Which project would you like to explore?**  
-- [CovidDataFlow (Backend)](https://github.com/mozartCuman/covidDataFlow)  
-- [CovidDataFlow_Frontend](https://github.com/mozartCuman/covidDataFlow_Frontend)  
-- [Personal Blog](https://github.com/mozartCuman/blog_pessoal)  
-- [ShapeOne](https://github.com/mozartCuman/shapeone)  
-
----
-
-## 📫 Let's Connect!
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mozart-cuman-albuquerque/)  
-[![Email](https://img.shields.io/badge/Email-white?style=for-the-badge&logo=gmail)](mailto:mozartcuman@gmail.com)
-
----
-
-<!-- Final Nerd GIF -->
-<p align="center">
-  <img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="600" alt="Live Long and Prosper">
-</p>
+</div>
