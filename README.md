@@ -4,7 +4,9 @@
 
 ### SOFTWARE ENGINEERING / SYSTEMS ARCHITECTURE / APPLIED RESEARCH
 
-*Build with purpose. Design for resilience. Never stop exploring.*
+*Build with purpose. Design for resilience. Explore boldly.*
+
+🖖 &nbsp; **Engineer by profession. Explorer by curiosity. Trekkie by choice.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-252A34?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mozart-cuman-albuquerque/)
 [![Portfolio](https://img.shields.io/badge/GitHub-Portfolio-B69A60?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mozartCuman?tab=repositories)
@@ -20,6 +22,8 @@ I am a software engineer working across full-stack development, system design an
 I approach engineering through modular architecture, practical experimentation, careful validation and continuous learning. My background includes Java and Spring Boot, full-stack development with React and TypeScript, and Python for automation and experimentation.
 
 > Complexity is not a feature. Understanding it is the work.
+
+I enjoy giving my experiments names inspired by mythology, history and science fiction. A little world-building never hurt a well-designed system. The name can be dramatic; the architecture should remain practical.
 
 ## 02 / Areas of practice
 
@@ -86,11 +90,17 @@ The following are research directions and portfolio goals, rather than claims of
 - Keep documentation close to the code.
 - Measure before claiming performance improvements.
 
-## 07 / Development activity
+## 07 / Beyond the terminal
+
+Science fiction, Star Trek, mythology, mathematical puzzles and the occasional ambitious experiment. I like the intersection between imagination and engineering: turning a strange idea into a working prototype, then figuring out what it takes to make it reliable.
+
+[![Spotify](https://img.shields.io/badge/Spotify-My_soundtrack-252A34?style=for-the-badge&logo=spotify&logoColor=1DB954)](https://open.spotify.com/user/31wa32vhhttafi5izozzrayx3fdi)
+
+## 08 / Development activity
 
 [![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=mozartCuman&bg_color=101114&color=B69A60&line=B69A60&point=E8E4D8&hide_border=true)](https://github.com/mozartCuman)
 
-## 08 / Background and continuous learning
+## 09 / Background and continuous learning
 
 Graduate of the Generation Brasil intensive training program (488 hours). Continuing to explore software architecture, network engineering, cybersecurity, mathematical logic and machine learning through practical projects and experiments.
 
