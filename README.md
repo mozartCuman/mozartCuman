@@ -1,45 +1,40 @@
 <div align="center">
 
-# M O Z A R T &nbsp; C U M A N
+<img src="./assets/bridge-console.svg" width="100%" alt="Mozart Cuman — Captain's log. Animated orbital scanner, stars and signal lights."/>
 
-### SOFTWARE ENGINEERING / SYSTEMS ARCHITECTURE / APPLIED RESEARCH
+# Hey, I'm Mozart Cuman. 🖖
 
-*Build with purpose. Design for resilience. Explore boldly.*
+**Software engineer by profession. Explorer by curiosity. Trekkie by choice.**
 
-🖖 &nbsp; **Engineer by profession. Explorer by curiosity. Trekkie by choice.**
+I build systems, ask too many questions, and give tiny prototypes names worthy of entire civilizations.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-252A34?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mozart-cuman-albuquerque/)
-[![Portfolio](https://img.shields.io/badge/GitHub-Portfolio-B69A60?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mozartCuman?tab=repositories)
+[![GitHub](https://img.shields.io/badge/GitHub-Mission_archive-7856B3?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mozartCuman?tab=repositories)
+[![Spotify](https://img.shields.io/badge/Spotify-Ship_soundtrack-1B513A?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/user/31wa32vhhttafi5izozzrayx3fdi)
 
 </div>
 
----
+## 🚀 Captain's log
 
-## 01 / Engineering mindset
+I'm a software engineer interested in what happens **behind the interface**: architecture, infrastructure, data, security, automation and the fascinating moment when a system decides to misbehave.
 
-I am a software engineer working across full-stack development, system design and infrastructure. My interests extend beyond building interfaces: I want to understand how software behaves under failure, how its components interact, and how it can evolve without sacrificing reliability.
+I like building things that are useful, unusual, or preferably both. One day it's a network map. The next, I'm trying to understand how a single artificial neuron works. The day after that, I've probably drawn an unnecessarily elaborate diagram.
 
-I approach engineering through modular architecture, practical experimentation, careful validation and continuous learning. My background includes Java and Spring Boot, full-stack development with React and TypeScript, and Python for automation and experimentation.
+> My side quests have side quests.
 
-> Complexity is not a feature. Understanding it is the work.
+## 🛰️ Mission board
 
-I enjoy giving my experiments names inspired by mythology, history and science fiction. A little world-building never hurt a well-designed system. The name can be dramatic; the architecture should remain practical.
+| Mission | What it is |
+| :--- | :--- |
+| 🌐 [**REXHammock**](https://github.com/mozartCuman/REXHammock) | A standalone network observability demo: synthetic regional signals, latency and incident timelines. The king keeps an eye on his network from his hammock. |
+| 🧪 [**CovidDataFlow**](https://github.com/mozartCuman/covidDataFlow) | A Python project for collecting, storing and retrieving data. |
+| 📊 [**CovidDataFlow Frontend**](https://github.com/mozartCuman/covidDataFlow_Frontend) | React interface for exploring that data. |
+| 🏋️ [**ShapeOne**](https://github.com/mozartCuman/shapeone) | A fitness application project. |
+| 📦 [**Delivery Rangers**](https://github.com/mozartCuman/delivery-rangers) | An earlier collaborative development project. |
 
-## 02 / Areas of practice
+A few of these are experiments, not production-grade starships. That's part of the fun.
 
-| Discipline | Focus |
-| --- | --- |
-| Software architecture | Modular components, reusable interfaces, maintainability and integration |
-| Full-stack engineering | React, TypeScript, APIs, relational databases and authentication |
-| Data engineering | Data ingestion, processing, schema evolution and analytics |
-| Reliability | Idempotency, failure recovery, observability and controlled releases |
-| Infrastructure | Network topology, visualization and local-first engineering tools |
-| Security research | Authorized testing, access control, isolation and defensive design |
-| Applied research | Computational geometry, simulation and neural network fundamentals |
-
-## 03 / Technology stack
-
-**Application engineering**
+## 🛠️ What's in the engineering bay?
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-252A34?style=flat-square&logo=typescript&logoColor=3178C6)
 ![React](https://img.shields.io/badge/React-252A34?style=flat-square&logo=react&logoColor=61DAFB)
@@ -48,8 +43,6 @@ I enjoy giving my experiments names inspired by mythology, history and science f
 ![Java](https://img.shields.io/badge/Java-252A34?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-252A34?style=flat-square&logo=springboot&logoColor=6DB33F)
 
-**Data and infrastructure**
-
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-252A34?style=flat-square&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-252A34?style=flat-square&logo=supabase&logoColor=3ECF8E)
 ![MySQL](https://img.shields.io/badge/MySQL-252A34?style=flat-square&logo=mysql&logoColor=white)
@@ -57,63 +50,42 @@ I enjoy giving my experiments names inspired by mythology, history and science f
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-252A34?style=flat-square&logo=githubactions&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-252A34?style=flat-square&logo=linux&logoColor=FCC624)
 
-## 04 / Selected public work
+## 🧠 Current rabbit holes
 
-| Project | Domain | Description |
-| --- | --- | --- |
-| [CovidDataFlow](https://github.com/mozartCuman/covidDataFlow) | Data engineering | Python project for data collection, persistence and retrieval |
-| [CovidDataFlow Frontend](https://github.com/mozartCuman/covidDataFlow_Frontend) | Data visualization | React interface for exploring collected data |
-| [ShapeOne](https://github.com/mozartCuman/shapeone) | Application development | Fitness application project |
-| [Delivery Rangers](https://github.com/mozartCuman/delivery-rangers) | Application development | Earlier collaborative development project |
+- Mapping infrastructure: networks, topology, latency and regional failures.
+- Neural networks from first principles. Before the billions of parameters, let's understand one neuron.
+- Defensive security, reliable data integration and systems that survive bad days.
+- Mathematical logic, computational geometry and simulations.
 
-My public repositories also document the foundations of my engineering journey, including object-oriented programming, relational databases, API development and front-end engineering.
+<details>
+<summary>📖 Open the engineering manual (yes, I have one)</summary>
 
-## 05 / Research and development agenda
+- Make modular systems, not clever piles of tangled code.
+- If something fails, show why. If we don't know what happened, say so.
+- Measure first, optimize second, celebrate third.
+- Respect authorization and data boundaries.
+- Keep the experiments fun, the tests honest, and the backups real.
 
-The following are research directions and portfolio goals, rather than claims of finished public products.
+I graduated from the Generation Brasil intensive training program (488 hours) and keep learning through hands-on projects. My professional and private work stays separate from this public portfolio; public demos use independent implementations and synthetic data where appropriate.
 
-| Direction | Objective |
-| --- | --- |
-| Infrastructure cartography | Model physical networks as interactive, portable topology graphs |
-| Distributed observability | Explore availability, latency and failure isolation in controlled environments |
-| Secure-by-design systems | Demonstrate tenant isolation, authorization and auditability in synthetic labs |
-| Reliable data integration | Study idempotent synchronization, retries and reconciliation |
-| Applied computational geometry | Translate mathematical models into visual simulations |
-| Neural networks from first principles | Implement and explain core learning algorithms without relying on opaque abstractions |
+</details>
 
-## 06 / Engineering principles
+## 🎶 Off-duty transmissions
 
-- Prefer reusable solutions over isolated patches.
-- Make system behavior observable and failure modes explicit.
-- Validate changes in controlled environments before releasing them.
-- Treat authorization, privacy and data integrity as architectural concerns.
-- Keep documentation close to the code.
-- Measure before claiming performance improvements.
+Star Trek, mythology, history, music, mathematical puzzles and an unreasonable appreciation for a good project name.
 
-## 07 / Beyond the terminal
+**Favorite kind of plot twist:** a strange idea that actually works.
 
-Science fiction, Star Trek, mythology, mathematical puzzles and the occasional ambitious experiment. I like the intersection between imagination and engineering: turning a strange idea into a working prototype, then figuring out what it takes to make it reliable.
+## 📡 Flight record
 
-[![Spotify](https://img.shields.io/badge/Spotify-My_soundtrack-252A34?style=for-the-badge&logo=spotify&logoColor=1DB954)](https://open.spotify.com/user/31wa32vhhttafi5izozzrayx3fdi)
-
-## 08 / Development activity
-
-[![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=mozartCuman&bg_color=101114&color=B69A60&line=B69A60&point=E8E4D8&hide_border=true)](https://github.com/mozartCuman)
-
-## 09 / Background and continuous learning
-
-Graduate of the Generation Brasil intensive training program (488 hours). Continuing to explore software architecture, network engineering, cybersecurity, mathematical logic and machine learning through practical projects and experiments.
-
-My professional and private work is intentionally separated from this public portfolio. Public demonstrations use independent implementations and synthetic data where appropriate.
+[![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=mozartCuman&bg_color=101023&color=E8D6FF&line=B59AFB&point=F2DA9B&hide_border=true)](https://github.com/mozartCuman)
 
 ---
 
 <div align="center">
 
-**MOZART CUMAN**
+**Live long, prosper, and please commit your code. 🖖**
 
-*Software engineering is a discipline of curiosity, precision and responsibility.*
-
-Live long and prosper. 🖖
+<sub>End transmission. For now.</sub>
 
 </div>
