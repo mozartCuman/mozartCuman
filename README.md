@@ -2,6 +2,8 @@
 
 <img src="./assets/bridge-console.svg" width="100%" alt="Mozart Cuman — Captain's log. Animated orbital scanner, stars and signal lights."/>
 
+<img src="./assets/incoming-transmission.svg" width="100%" alt="Incoming transmission: Build well. Stay curious. Explore boldly. Animated messages and signal bars."/>
+
 # Hey, I'm Mozart Cuman. 🖖
 
 **Software engineer by profession. Explorer by curiosity. Trekkie by choice.**
@@ -12,9 +14,16 @@ I build systems, ask too many questions, and give tiny prototypes names worthy o
 [![GitHub](https://img.shields.io/badge/GitHub-Mission_archive-7856B3?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mozartCuman?tab=repositories)
 [![Spotify](https://img.shields.io/badge/Spotify-Ship_soundtrack-1B513A?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/user/31wa32vhhttafi5izozzrayx3fdi)
 
+
+[**01 Log**](#bridge-log "Captain's log: the human behind the keyboard") · [**02 Missions**](#mission-board "Public projects and experiments") · [**03 Engineering**](#engineering-bay "Disciplines and tools") · [**04 Research**](#research-lab "Experiments from first principles") · [**05 Off-duty**](#off-duty "Sci-fi, music and other terrestrial interests") · [**06 Flight record**](#flight-record "Development activity")
+
 </div>
 
-## 🚀 Captain's log
+<img src="./assets/circuit-divider.svg" width="100%" alt=""/>
+
+<a name="bridge-log"></a>
+
+## 🚀 01 / Captain's log
 
 I'm a software engineer interested in what happens **behind the interface**: architecture, infrastructure, data, security, automation and the fascinating moment when a system decides to misbehave.
 
@@ -22,19 +31,56 @@ I like building things that are useful, unusual, or preferably both. One day it'
 
 > My side quests have side quests.
 
-## 🛰️ Mission board
+```python
+# Mission loop: suspiciously familiar
+while curiosity:
+    imagine()
+    prototype()
+    test_the_weird_cases()
+    learn()
+```
+
+I enjoy the messy middle between a wild idea and a reliable implementation. **Architecture matters. Data integrity matters. So does the audacity to try something new.**
+
+<img src="./assets/circuit-divider.svg" width="100%" alt=""/>
+
+<a name="mission-board"></a>
+
+## 🛰️ 02 / Mission board
+
+<a href="https://github.com/mozartCuman/REXHammock" title="Open the REXHammock demo"><img src="./assets/rexhammock-feature.svg" width="100%" alt="REXHammock: public synthetic network observability demo, with animated signal-correlation diagram."/></a>
+
+**Selected public work**
 
 | Mission | What it is |
 | :--- | :--- |
-| 🌐 [**REXHammock**](https://github.com/mozartCuman/REXHammock) | A standalone network observability demo: synthetic regional signals, latency and incident timelines. The king keeps an eye on his network from his hammock. |
-| 🧪 [**CovidDataFlow**](https://github.com/mozartCuman/covidDataFlow) | A Python project for collecting, storing and retrieving data. |
-| 📊 [**CovidDataFlow Frontend**](https://github.com/mozartCuman/covidDataFlow_Frontend) | React interface for exploring that data. |
-| 🏋️ [**ShapeOne**](https://github.com/mozartCuman/shapeone) | A fitness application project. |
-| 📦 [**Delivery Rangers**](https://github.com/mozartCuman/delivery-rangers) | An earlier collaborative development project. |
+| 🌐 [**REXHammock**](https://github.com/mozartCuman/REXHammock "Regional signals, latency and incident timelines") | A standalone network observability demo: synthetic regional signals, latency and incident timelines. The king keeps an eye on his network from his hammock. |
+| 🧪 [**CovidDataFlow**](https://github.com/mozartCuman/covidDataFlow "Python data pipeline") | A Python project for collecting, storing and retrieving data. |
+| 📊 [**CovidDataFlow Frontend**](https://github.com/mozartCuman/covidDataFlow_Frontend "React data visualization") | React interface for exploring that data. |
+| 🏋️ [**ShapeOne**](https://github.com/mozartCuman/shapeone "Fitness application") | A fitness application project. |
+| 📦 [**Delivery Rangers**](https://github.com/mozartCuman/delivery-rangers "Collaborative development project") | An earlier collaborative development project. |
 
 A few of these are experiments, not production-grade starships. That's part of the fun.
 
-## 🛠️ What's in the engineering bay?
+<details>
+<summary><b>🔎 Mission parameters — what I look for in a system</b></summary>
+
+- **Architecture:** clear component boundaries, reusable interfaces and evolvability.
+- **Reliability:** idempotency, recovery paths, observability and controlled releases.
+- **Security:** authorized testing, tenant isolation, authentication and auditability.
+- **Data:** schemas, integration, consistency and reconciliation.
+
+</details>
+
+<img src="./assets/circuit-divider.svg" width="100%" alt=""/>
+
+<a name="engineering-bay"></a>
+
+## 🛠️ 03 / Engineering bay
+
+<img src="./assets/engineering-modules.svg" width="100%" alt="Four engineering modules: architecture, reliability, infrastructure, and AI and research."/>
+
+**The toolkit changes. The principles don't.**
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-252A34?style=flat-square&logo=typescript&logoColor=3178C6)
 ![React](https://img.shields.io/badge/React-252A34?style=flat-square&logo=react&logoColor=61DAFB)
@@ -50,7 +96,13 @@ A few of these are experiments, not production-grade starships. That's part of t
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-252A34?style=flat-square&logo=githubactions&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-252A34?style=flat-square&logo=linux&logoColor=FCC624)
 
-## 🧠 Current rabbit holes
+<img src="./assets/circuit-divider.svg" width="100%" alt=""/>
+
+<a name="research-lab"></a>
+
+## 🧠 04 / Research lab
+
+*Unreasonable questions, approached with reasonable experiments.*
 
 - Mapping infrastructure: networks, topology, latency and regional failures.
 - Neural networks from first principles. Before the billions of parameters, let's understand one neuron.
@@ -58,7 +110,7 @@ A few of these are experiments, not production-grade starships. That's part of t
 - Mathematical logic, computational geometry and simulations.
 
 <details>
-<summary>📖 Open the engineering manual (yes, I have one)</summary>
+<summary><b>📖 Open the engineering manual (yes, I have one)</b></summary>
 
 - Make modular systems, not clever piles of tangled code.
 - If something fails, show why. If we don't know what happened, say so.
@@ -70,22 +122,42 @@ I graduated from the Generation Brasil intensive training program (488 hours) an
 
 </details>
 
-## 🎶 Off-duty transmissions
+<img src="./assets/circuit-divider.svg" width="100%" alt=""/>
+
+<a name="off-duty"></a>
+
+## 🎶 05 / Off-duty transmissions
 
 Star Trek, mythology, history, music, mathematical puzzles and an unreasonable appreciation for a good project name.
 
 **Favorite kind of plot twist:** a strange idea that actually works.
 
-## 📡 Flight record
+<details>
+<summary><b>🛸 Human found aboard — optional lore</b></summary>
+
+- **Sci-fi:** Star Trek and the question of what civilization could become.
+- **Mythology and history:** wonderful sources of project names and inconveniently ambitious ideas.
+- **Mathematics:** because a beautiful solution deserves a proof.
+- **Music:** [the ship has a soundtrack.](https://open.spotify.com/user/31wa32vhhttafi5izozzrayx3fdi "Open my Spotify profile")
+
+</details>
+
+<img src="./assets/circuit-divider.svg" width="100%" alt=""/>
+
+<a name="flight-record"></a>
+
+## 📡 06 / Flight record
 
 [![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=mozartCuman&bg_color=101023&color=E8D6FF&line=B59AFB&point=F2DA9B&hide_border=true)](https://github.com/mozartCuman)
 
----
+<img src="./assets/circuit-divider.svg" width="100%" alt=""/>
 
 <div align="center">
 
+<img src="./assets/end-transmission.svg" width="100%" alt="End transmission, next mission always loading. Animated original starship and star trails."/>
+
 **Live long, prosper, and please commit your code. 🖖**
 
-<sub>End transmission. For now.</sub>
+<sub>Professional when it matters. Eccentric by design.</sub>
 
 </div>
